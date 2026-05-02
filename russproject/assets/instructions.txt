@@ -1,0 +1,31 @@
+# # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # #
+#                                                                                                                     #
+#                                                INSTRUCTIONS                                                         #
+#                                                                                                                     #
+#    Every player has a revolver with a {cilinder_cap} cartridge capacity and {cartridges} cartridge/s loaded. #
+#                                                                                                                     #
+#    We'll chose in a random order every player in the game at each round.                                            #
+#    The choosen player have 3 choices in his turn, he can either;                                                    #
+#                                                                                                                     #
+#    1) 'Pull the trigger'                                                                                            #
+#    2) 'Load an extra cartridge'                                                                                     #
+#    3) 'Spin' (only {spins} times in the game) #
+#                                                                                                                     #
+#    When a player only remain whit 1 empty chamber he is forced to pull the trigger in his next turn.                #
+#    The Last player remaining in the game is the winner!                                                             #
+#                                                                                                                     #
+#    Definitions:                                                                                                     #
+#      'Chamber/s' --> Places where cartridges are put in the revolver                                                #
+#      'Firing Chamber' --> The chamber that's gonna be percussed                                                     #
+#      'Pull the trigger' --> Percussing the revolver at yourself                                                     #
+#      'Load an extra cartridge' --> Consists on Loading a cartridge in a random chamber                              #
+#      'Spin' --> Turning randomly the cylinder of the revolver and randomizing the position of the firing chamber    #
+#      'Shoot' --> Percussing a chamber loaded with a cartridge                                                       #
+#                                                                                                                     #
+#    Extra note --> The revolver only can shoot when it percusses a chamber loaded with a cartridge.                  #
+#                  If the revolver shoots you; you die and lost the game.                                             #
+#                                                                                                                     #
+#    Good Luck!                                                                                                       #
+#                                                                                Credits:  Nicolás Buttazzoni         #
+#                                                                                                                     #
+# # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # #
